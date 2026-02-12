@@ -1,0 +1,12 @@
+#!/bin/sh
+# Launch Weston kiosk shell with Chromium
+# The app is configured in /etc/xdg/weston/weston.ini
+
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+export XDG_CONFIG_HOME=/etc/xdg
+
+# Ensure runtime dir exists
+mkdir -p "$XDG_RUNTIME_DIR"
+chmod 700 "$XDG_RUNTIME_DIR"
+
+exec weston --config=/etc/xdg/weston/weston-kiosk.ini

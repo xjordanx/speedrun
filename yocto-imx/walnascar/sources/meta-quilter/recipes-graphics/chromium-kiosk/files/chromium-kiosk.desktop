@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Chromium Kiosk
+Comment=Fullscreen Chromium browser
+Exec=/usr/bin/chromium-kiosk-start
+Type=Application
+DesktopNames=chromium-kiosk
